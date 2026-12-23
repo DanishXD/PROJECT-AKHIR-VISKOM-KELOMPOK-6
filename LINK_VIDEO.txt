@@ -1,0 +1,9 @@
+LINK VIDEO PRESENTASI (10 MENIT)
+================================
+Video presentasi: [GANTI DENGAN LINK GOOGLE DRIVE / YOUTUBE UNLISTED]
+
+Catatan:
+- Durasi video presentasi wajib tepat 10 menit.
+- Jika ukuran file video terlalu besar untuk diunggah ke class.ipb.ac.id, sertakan tautan video di atas di dalam arsip ini.
+- Repositori GitHub: https://github.com/DanishXD/PROJECT-AKHIR-VISKOM-KELOMPOK-6
+- Dataset CWFID: https://github.com/DanishXD/PROJECT-AKHIR-VISKOM-KELOMPOK-6/tree/main/dataset-1.0

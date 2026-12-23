@@ -62,17 +62,19 @@ U-Net unggul tipis atas metode klasik, tetapi E1 sangat kompetitif. Kernel morfo
 .
 ├── Proyek2_Segmentasi_Vegetasi_CWFID_Final_revisi.ipynb   # Notebook final (63 sel)
 ├── dataset-1.0/                                           # Dataset CWFID lengkap
+├── dokumen/
+│   ├── Laporan_Teknis_Proyek2_CWFID_Kelompok6.docx / .pdf
+│   ├── Presentasi_Proyek2_CWFID_Kelompok6.pptx / .pdf
+│   ├── Daftar_Sumber_Data_dan_Kontribusi_Kelompok6.docx / .pdf
+│   └── figures/                                           # Gambar untuk laporan
 ├── outputs_project2_final/
-│   ├── dokumen/
-│   │   ├── Laporan_Teknis_Proyek2_CWFID_Kelompok6.docx / .pdf
-│   │   ├── Presentasi_Proyek2_CWFID_Kelompok6.pptx / .pdf
-│   │   └── Daftar_Sumber_Data_dan_Kontribusi_Kelompok6.docx / .pdf
-│   ├── figs/ dan figs_report/                             # Gambar hasil dan gambar laporan
+│   ├── tables/                                            # Tabel hasil eksperimen (*.csv)
+│   ├── metrics/                                           # Ringkasan metrik dan konfigurasi (*.json)
+│   ├── figures/                                           # Gambar hasil eksperimen (*.png)
+│   ├── models/                                            # Model final E2 (unet_cwfid_final.pt)
+│   ├── predictions/                                       # Prediksi test final (preds_test_final.npz)
 │   ├── tuning/                                            # Hasil random search dan model tuning
-│   ├── *.csv / *.json                                     # Tabel metrik, split, analisis kesalahan
-│   ├── unet_cwfid_final.pt                                # Model final E2
-│   ├── preds_test_final.npz                               # Prediksi test final
-│   └── fig_mask_prediksi_E1_E2_E3.png                     # Perbandingan mask prediksi
+│   └── baseline_v2/                                       # Baseline U-Net v2 (model + hasil)
 ├── requirements.txt                                       # Daftar dependensi Python
 └── README.md
 ```
@@ -90,8 +92,8 @@ U-Net unggul tipis atas metode klasik, tetapi E1 sangat kompetitif. Kernel morfo
 
 ## Dokumen dan Tautan
 
-- **Laporan teknis:** `outputs_project2_final/dokumen/Laporan_Teknis_Proyek2_CWFID_Kelompok6.pdf`
-- **Slide presentasi:** `outputs_project2_final/dokumen/Presentasi_Proyek2_CWFID_Kelompok6.pdf`
-- **Daftar sumber data dan kontribusi anggota:** `outputs_project2_final/dokumen/Daftar_Sumber_Data_dan_Kontribusi_Kelompok6.pdf`
+- **Laporan teknis:** `dokumen/Laporan_Teknis_Proyek2_CWFID_Kelompok6.pdf`
+- **Slide presentasi:** `dokumen/Presentasi_Proyek2_CWFID_Kelompok6.pdf`
+- **Daftar sumber data dan kontribusi anggota:** `dokumen/Daftar_Sumber_Data_dan_Kontribusi_Kelompok6.pdf`
 - **Video presentasi (10 menit):** _[isi tautan video setelah direkam]_
 - **Repositori GitHub:** https://github.com/DanishXD/PROJECT-AKHIR-VISKOM-KELOMPOK-6
