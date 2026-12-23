@@ -73,6 +73,7 @@ U-Net unggul tipis atas metode klasik, tetapi E1 sangat kompetitif. Kernel morfo
 │   ├── unet_cwfid_final.pt                                # Model final E2
 │   ├── preds_test_final.npz                               # Prediksi test final
 │   └── fig_mask_prediksi_E1_E2_E3.png                     # Perbandingan mask prediksi
+├── requirements.txt                                       # Daftar dependensi Python
 └── README.md
 ```
 
@@ -81,7 +82,7 @@ U-Net unggul tipis atas metode klasik, tetapi E1 sangat kompetitif. Kernel morfo
 ## Cara Menjalankan Notebook
 
 1. Buka `Proyek2_Segmentasi_Vegetasi_CWFID_Final_revisi.ipynb` di Jupyter Notebook atau Google Colab.
-2. Pasang dependensi utama: `numpy`, `pandas`, `matplotlib`, `opencv-python`, `torch`, `pyyaml`, `scikit-image` (sesuaikan dengan sel import notebook).
+2. Pasang dependensi dengan `pip install -r requirements.txt` (pustaka utama: `numpy`, `pandas`, `matplotlib`, `opencv-python`, `torch`, `pyyaml`, `pillow`, `scipy`).
 3. Pastikan folder `dataset-1.0/` berada di direktori yang sama dengan notebook. Notebook membaca citra/mask dari folder tersebut dan menulis hasil ke `outputs_project2_final/`.
 4. Seluruh eksperimen menggunakan `SEED = 42`; pelatihan dan evaluasi dapat dijalankan di CPU. Model final dan seluruh keluaran yang sudah dijalankan tersedia di `outputs_project2_final/`.
 
