@@ -1,0 +1,7 @@
+kelompok,name,lr,batch,crop,epochs_run,best_epoch,best_val_dice,final_val_dice,total_sec
+random search (maks 12 epoch),trial1_lr1e-3_b32_c128,0.001,32,128,10,6,0.892935,0.882644,526.2
+random search (maks 12 epoch),trial2_lr3e-3_b32_c128,0.003,32,128,10,6,0.902306,0.884782,507.8
+random search (maks 12 epoch),trial3_lr3e-4_b16_c96,0.0003,16,96,12,10,0.898167,0.89362,478.7
+random search (maks 12 epoch),trial4_lr3e-3_b16_c96,0.003,16,96,8,4,0.911505,0.883432,324.0
+baseline v2 (30 epoch),baseline_v2,0.001,16,128,30,23,0.9218,0.9004,1916.7
+final tuned (30 epoch),final_tuned,0.003,16,96,17,9,0.913014,0.892346,676.3

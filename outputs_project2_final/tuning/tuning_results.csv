@@ -1,0 +1,5 @@
+name,lr,batch,crop,max_epochs,patience,epochs_run,best_epoch,best_val_dice,final_val_dice,final_train_loss,total_sec,sec_per_epoch,params,ckpt
+trial1_lr1e-3_b32_c128,0.001,32,128,12,4,10,6,0.892935,0.882644,0.756788,526.2,52.6,467169,C:\Users\danis\Documents\PROJECT_VISKOM\outputs_project2_final\tuning\trial1_lr1e-3_b32_c128.pt
+trial2_lr3e-3_b32_c128,0.003,32,128,12,4,10,6,0.902306,0.884782,0.356149,507.8,50.8,467169,C:\Users\danis\Documents\PROJECT_VISKOM\outputs_project2_final\tuning\trial2_lr3e-3_b32_c128.pt
+trial3_lr3e-4_b16_c96,0.0003,16,96,12,4,12,10,0.898167,0.89362,0.853994,478.7,39.9,467169,C:\Users\danis\Documents\PROJECT_VISKOM\outputs_project2_final\tuning\trial3_lr3e-4_b16_c96.pt
+trial4_lr3e-3_b16_c96,0.003,16,96,12,4,8,4,0.911505,0.883432,0.351374,324.0,40.5,467169,C:\Users\danis\Documents\PROJECT_VISKOM\outputs_project2_final\tuning\trial4_lr3e-3_b16_c96.pt

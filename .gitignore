@@ -1,0 +1,22 @@
+# Template, arsip besar, dan duplikat (tidak dipublikasikan)
+Template PPT IPB.pptx
+*.zip
+arsip_v2_lama/
+PUNYA-QILA/
+Pengumpulan_Proyek2_CWFID_Kelompok6/
+panduan_presentasi/
+PPT_VISKOM_KEL6_Progrep_IPB_v3.pptx
+Proposal Project CV Kelompok 6 (1).docx
+Panduan_Proyek_Akhir_Visi_Komputer.pdf
+
+# Notebook versi lama
+Proyek2_Segmentasi_Vegetasi_CWFID_Final.ipynb
+Proyek2_Segmentasi_Vegetasi_CWFID_v2.ipynb
+Segmentasi_Vegetasi_CWFID_Kelompok6.ipynb
+
+# Lingkungan dan cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

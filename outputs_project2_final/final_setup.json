@@ -1,0 +1,31 @@
+{
+  "model_source": "baseline",
+  "model_desc": "U-Net baseline v2 (lr=0,001, batch=16, crop=128, 30 epoch)",
+  "threshold": 0.55,
+  "val_iou": 0.9001849170262987,
+  "val_dice": 0.947375437068246,
+  "baseline_val_iou": 0.9001849170262987,
+  "tuned_val_iou": 0.896268878433194,
+  "best_trial_cfg": {
+    "lr": 0.003,
+    "batch": 16,
+    "crop": 96
+  },
+  "final_result": {
+    "name": "final_tuned",
+    "lr": 0.003,
+    "batch": 16,
+    "crop": 96,
+    "max_epochs": 30,
+    "patience": 8,
+    "epochs_run": 17,
+    "best_epoch": 9,
+    "best_val_dice": 0.913014,
+    "final_val_dice": 0.892346,
+    "final_train_loss": 0.319374,
+    "total_sec": 676.3,
+    "sec_per_epoch": 39.8,
+    "params": 467169,
+    "ckpt": "C:\\Users\\danis\\Documents\\PROJECT_VISKOM\\outputs_project2_final\\tuning\\final_tuned.pt"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "E2_minus_E1_IoU": {
+    "mean": 0.012615378855453468,
+    "std": 0.021236864236919475,
+    "win": 16,
+    "tie": 0,
+    "lose": 4,
+    "wilcoxon_stat": 39.0,
+    "wilcoxon_p": 0.012079238891601562
+  },
+  "E2_minus_E1_Dice": {
+    "mean": 0.007114432788424274,
+    "std": 0.01204561664975393,
+    "win": 16,
+    "tie": 0,
+    "lose": 4,
+    "wilcoxon_stat": 39.0,
+    "wilcoxon_p": 0.012079238891601562
+  },
+  "E3_minus_E2_IoU": {
+    "mean": 0.0,
+    "std": 0.0,
+    "win": 0,
+    "tie": 20,
+    "lose": 0,
+    "wilcoxon_stat": 0.0,
+    "wilcoxon_p": NaN
+  },
+  "E3_minus_E2_Dice": {
+    "mean": 0.0,
+    "std": 0.0,
+    "win": 0,
+    "tie": 20,
+    "lose": 0,
+    "wilcoxon_stat": 0.0,
+    "wilcoxon_p": NaN
+  }
+}

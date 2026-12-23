@@ -1,0 +1,17 @@
+{
+  "name": "final_tuned",
+  "lr": 0.003,
+  "batch": 16,
+  "crop": 96,
+  "max_epochs": 30,
+  "patience": 8,
+  "epochs_run": 17,
+  "best_epoch": 9,
+  "best_val_dice": 0.913014,
+  "final_val_dice": 0.892346,
+  "final_train_loss": 0.319374,
+  "total_sec": 676.3,
+  "sec_per_epoch": 39.8,
+  "params": 467169,
+  "ckpt": "C:\\Users\\danis\\Documents\\PROJECT_VISKOM\\outputs_project2_final\\tuning\\final_tuned.pt"
+}

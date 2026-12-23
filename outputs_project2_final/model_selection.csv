@@ -1,0 +1,3 @@
+kandidat,val_IoU,val_Dice,ambang,dipilih,selisih_val_IoU_tuned_minus_baseline
+"Baseline v2 (lr=1e-3, batch=16, crop=128, 30 epoch)",0.9001849170262987,0.947375437068246,0.55,True,-0.0039160385931046315
+"Tuned (lr=0.003, batch=16, crop=96, 17 epoch)",0.896268878433194,0.9451979106233541,0.6,False,-0.0039160385931046315
