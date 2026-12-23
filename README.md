@@ -4,7 +4,7 @@
 
 **Mata kuliah:** KEB1412 Visi Komputer (Kelas P1)  
 **Program studi:** Sarjana Kecerdasan Buatan, Sekolah Sains Data, Matematika dan Informatika, IPB University  
-**Dosen pengampu:** Dr. Toto Haryanto  
+**Dosen pengampu:** Prof. Dr. Yeni Herdiyeni  
 **Proyek:** Proyek 2 — Segmentasi vegetasi pada lahan pertanian menggunakan pengolahan citra dan CNN
 
 ---
