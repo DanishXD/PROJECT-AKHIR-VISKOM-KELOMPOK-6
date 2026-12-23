@@ -95,5 +95,5 @@ U-Net unggul tipis atas metode klasik, tetapi E1 sangat kompetitif. Kernel morfo
 - **Laporan teknis:** `dokumen/Laporan_Teknis_Proyek2_CWFID_Kelompok6.pdf`
 - **Slide presentasi:** `dokumen/Presentasi_Proyek2_CWFID_Kelompok6.pdf`
 - **Daftar sumber data dan kontribusi anggota:** `dokumen/Daftar_Sumber_Data_dan_Kontribusi_Kelompok6.pdf`
-- **Video presentasi (10 menit):** _[isi tautan video setelah direkam]_
+- **Video presentasi (10 menit):** https://drive.google.com/drive/folders/1LpYx8bc8F_MqhBIiOe2Lnj3NX21LZYE3?usp=sharing
 - **Repositori GitHub:** https://github.com/DanishXD/PROJECT-AKHIR-VISKOM-KELOMPOK-6
